@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+*.exe
+*.dll
+*.pdb
+*.runtimeconfig.json
+*.deps.json
+*.csproj.user
+memopad_data.json
